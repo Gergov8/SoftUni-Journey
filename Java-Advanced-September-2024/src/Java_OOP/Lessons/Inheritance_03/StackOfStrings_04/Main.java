@@ -1,0 +1,7 @@
+package JAVA_OOP.LESSONS.Inheritance_03.StackOfStrings_04;
+
+public class Main {
+    public static void main(String[] args) {
+        StackOfStrings strings = new StackOfStrings();
+    }
+}

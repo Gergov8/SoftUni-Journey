@@ -1,0 +1,49 @@
+html {
+    font-family: Lato, sans-serif;
+}
+
+.container {
+    display: block;
+    border: 1px solid #ccc;
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+details {
+    border-bottom: 1px solid #ccc;
+}
+
+summary {
+   padding: 20px;
+   font-weight: bold;
+}
+
+p {
+    padding: 0px 20px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+details summary::marker {
+    content: none;
+}
+
+details summary::before {
+    content: ">";
+    display: inline-block;
+    margin-right: 8px;
+    transition: transform 0.2s ease;
+}
+
+details[open] summary::before {
+    content: "⌄"; /* Open arrow */
+}
+
+details:hover {
+    cursor: pointer;
+}
+
+details, summary:active {
+    transition: 2s;
+}

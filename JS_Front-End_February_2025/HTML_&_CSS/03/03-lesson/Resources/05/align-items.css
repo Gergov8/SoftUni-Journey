@@ -1,0 +1,50 @@
+.flex-container-stretch {
+    display: flex;
+    width: 400px;
+    height: 200px;
+    padding: 1em;
+    border: 2px solid blue;
+    align-items: stretch;
+}
+
+.flex-item {
+    background: #eee;
+    padding: 20px;
+    border: 2px solid #000;
+}
+
+.flex-container-flex-start {
+    display: flex;
+    width: 400px;
+    height: 200px;
+    padding: 1em;
+    border: 2px solid blue;
+    align-items: flex-start;
+}
+
+.flex-container-center {
+    display: flex;
+    width: 400px;
+    height: 200px;
+    padding: 1em;
+    border: 2px solid blue;
+    align-items: center;
+}
+
+.flex-container-flex-end {
+    display: flex;
+    width: 400px;
+    height: 200px;
+    padding: 1em;
+    border: 2px solid blue;
+    align-items: flex-end;
+}
+
+.flex-container-baseline {
+    display: flex;
+    width: 400px;
+    height: 200px;
+    padding: 1em;
+    border: 2px solid blue;
+    align-items: baseline;
+}

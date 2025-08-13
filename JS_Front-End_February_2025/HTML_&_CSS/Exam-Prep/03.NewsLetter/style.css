@@ -1,0 +1,290 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Oleo+Script:wght@400;700&family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&display=swap');
+
+.section.site-header {
+    margin-bottom: 2em;
+}
+
+.section.site-header .inner {
+    display: flex;
+    padding: 4em 0 2em;
+    align-items: center;
+}
+
+.section.site-header .site-branding {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+}
+
+.section.site-header .site-title {
+    font-size: 3em;
+    font-family: 'Oleo Script', sans-serif;
+    background: #57A390;
+    border-radius: 0.3rem;
+    color: white;
+    line-height: 1;
+    padding: 0.5rem 1rem;
+    font-weight: normal;
+}
+
+.section.site-header .site-description {
+    font-weight: bold;
+}
+
+
+.section.site-header nav {
+    margin-left: auto;
+}
+
+.section.site-header nav ul {
+    display: flex;
+    gap: 2em;
+    padding-bottom: 0;
+}
+
+.section.site-header nav a,
+.section.site-header nav li {
+    display: block;
+}
+
+.section.site-header nav a {
+    color: #696969;
+    padding: 0.5em 1em;
+    border-radius: 0.3em;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.section.site-header nav li.active a {
+    background: #444;
+    color: white;
+}
+
+.section.banner {
+    margin-bottom: 4em;
+}
+
+.section.banner .inner {
+    background: white;
+    border-radius: 0.5em;
+    padding: 4em;
+    display: flex;
+    gap: 4em;
+}
+
+.section.banner .text {
+    flex: 0 1 60%;
+}
+
+.section.banner .text h2 {
+    font-size: 5em;
+    line-height: 1;
+}
+
+.section.banner .text p {
+    font-size: 4em;
+    line-height: 1;
+    font-weight: 100;
+    padding: 0;
+}
+
+.section.banner .buttons {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.section.banner .buttons .button {
+    display: flex;
+    justify-content: space-between;
+    font-size: 3em;
+    font-weight: bold;
+    line-height: 1;
+    background: #F2F2F2;
+    border-radius: 0.4rem;
+    text-decoration: none;
+    color: #444;
+    padding: 2rem 2.5rem;
+}
+
+.section.banner .buttons .button.primary {
+    background: #0090C5;
+    color: white;
+}
+
+.section.cards {
+    margin-bottom: 4em;
+}
+
+.section.cards .inner {
+    display: flex;
+    gap: 2em;
+}
+
+.section.cards .card {
+    overflow: hidden;
+    border-radius: 0.5em;
+    background: white;
+}
+
+.section.cards p {
+    font-weight: 100;
+    line-height: 1.8;
+    opacity: 0.7;
+}
+
+.section.cards .card-header {
+    padding: 3em 2.5em 0;
+}
+
+.section.cards .card-header h3 {
+    font-size: 1.4em;
+}
+
+.section.cards .card-content {
+    padding: 0em 2.5em;
+    line-height: 1;
+    padding-bottom: 2em;
+}
+
+.section.call-to-action {
+    background: white;
+    margin-bottom: 4em;
+}
+
+.section.call-to-action .inner {
+    display: flex;
+    gap: 4em;
+    padding: 5em 0;
+}
+
+.section.call-to-action h3 {
+    font-size: 2.5em;
+    line-height: 0.5;
+    padding-bottom: 2em;
+    margin-bottom: 0;
+    color: #444444;
+}
+
+.section.call-to-action h4 {
+    font-size: 1.5em;
+    color: #444444;
+}
+
+.section.call-to-action .aside {
+    flex: 0 0 30%;
+}
+
+.section.call-to-action .aside ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    padding: 0;
+    margin: 2em 0;
+}
+
+.section.call-to-action .aside ul li {
+    flex: 1 1 40%;
+    display: block;
+    overflow: hidden;
+    border-radius: 0.5em;
+}
+
+.section.call-to-action .main p {
+    line-height: 2.05;
+    font-weight: 100;
+    opacity: 0.7;
+    font-size: 1.21em;
+}
+
+.section.call-to-action .button{
+    display: inline-block;
+    font-size: 1.7em;
+    font-weight: bold;
+    line-height: 0.6;
+    border-radius: 0.4rem;
+    text-decoration: none;
+    padding: 2rem 2.5rem;
+    background: #0090C5;
+    color: white;
+    margin: 1em 0;
+}
+
+.section.site-footer {
+    margin-bottom: 10em;
+}
+
+.section.site-footer .columns {
+    display: flex;
+    gap: 2em;
+}
+
+.section.site-footer .columns .column {
+    flex: 1 1 25%;
+}
+
+.section.site-footer .column a {
+    color: #696969;
+}
+
+.section.site-footer .inner > p:last-child {
+    text-align: center;
+    font-weight: bold;
+}
+
+.section.site-footer .column ul{
+    padding: 0;
+}
+
+.section.site-footer .column ul li {
+    display: block;
+    padding-bottom: 0.5em;
+    margin-bottom: 5px;
+}
+
+.section.site-footer .column h6 {
+    font-size: 1.5em;
+    padding-bottom: 1em;
+}
+
+.socials {
+    display: flex;
+    gap: 0.4em;
+    margin-bottom: 1em;
+}
+
+.socials li {
+    display: block;
+    border-radius: 0.3em;
+    background: #494848;
+    line-height: 1;
+}
+
+.socials li a {
+    display: block;
+    padding: 0.5em;
+    font-size: 1.2em;
+    width: 2em;
+    text-align: center;
+    padding: 0.5em 0em 0em 0em;
+}
+
+.socials li a i {
+    color: #E5E4E4;
+}
+.section.site-footer .columns .column p {
+    color: #696969;
+    line-height: 1;
+}
+
+.section.site-footer .columns {
+    margin-bottom: 5em;
+}
+
+.nl {
+    font-weight: 100;
+    opacity: 0.7;
+    text-align: center;
+}

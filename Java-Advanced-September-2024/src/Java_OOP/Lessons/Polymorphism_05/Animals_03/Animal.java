@@ -1,0 +1,31 @@
+package JAVA_OOP.LESSONS.Polymorphism_05.Animals_03;
+
+public abstract class Animal {
+    private String name;
+    private String favouriteFood;
+
+    protected Animal(String name, String favouriteFood) {
+        this.setName(name);
+        this.setFavouriteFood(favouriteFood);
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getFavouriteFood() {
+        return favouriteFood;
+    }
+
+    public void setFavouriteFood(String favouriteFood) {
+        this.favouriteFood = favouriteFood;
+    }
+
+    public String explainSelf() {
+     return String.format("I am %s and my favorite food is %s", this.getName(), this.getFavouriteFood());
+    }
+}

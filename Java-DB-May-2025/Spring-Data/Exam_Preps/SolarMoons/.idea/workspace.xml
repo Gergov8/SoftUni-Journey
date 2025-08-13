@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ee3767d5-8476-46a7-8b8d-db95cb2388c2" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="2ngtwV6v8eiHwOtdpsffgwgRsn4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.TestDbColumnNames.columnsNames.executor": "Run",
+    "JUnit.TestDbDiscoverersTable.testPlanetsTable.executor": "Run",
+    "JUnit.TestDbForeignKeys.testForeignKeys.executor": "Run",
+    "JUnit.TestDbForeignKeysPlanets.testForeignKeys.executor": "Run",
+    "JUnit.TestDbMoonsTable.testPlanetsTable.executor": "Run",
+    "JUnit.TestDbPlanetsTable.executor": "Run",
+    "JUnit.TestDbPlanetsTable.testPlanetsTable.executor": "Run",
+    "JUnit.TestDbPrimaryKeys.testPrimaryKeys.executor": "Run",
+    "JUnit.TestDbTablesNames.tablesNames.executor": "Run",
+    "JUnit.sofuni.exam.areImported in SolarMoons.executor": "Run",
+    "JUnit.sofuni.exam.areImported.* and 1 more.executor": "Run",
+    "JUnit.sofuni.exam.database in SolarMoons.executor": "Run",
+    "JUnit.sofuni.exam.export in SolarMoons.executor": "Run",
+    "JUnit.sofuni.exam.importDiscoverers in SolarMoons.executor": "Run",
+    "JUnit.sofuni.exam.importMoons in SolarMoons.executor": "Run",
+    "JUnit.sofuni.exam.importPlanets in SolarMoons.executor": "Run",
+    "JUnit.sofuni.exam.importPlanets.* and 2 more.executor": "Run",
+    "JUnit.sofuni.exam.readFile in SolarMoons.executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "Spring Boot.SolarMoonsApplication.executor": "Run",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Softuni HTML",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "MavenSettings",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\User\Documents\SpringDataRetakeDec2024\Skeleton\SolarMoons\src\test\java\sofuni\exam" />
+      <recent name="C:\Users\User\Documents\SpringDataRetakeDec2024\Skeleton\SolarMoons\src\test" />
+      <recent name="C:\Users\User\Documents\SpringDataRetakeDec2024\Skeleton\SolarMoons\src\main\resources\files\xml" />
+      <recent name="C:\Users\User\Documents\SpringDataRetakeDec2024\Skeleton\SolarMoons\src\main\resources\files\json" />
+      <recent name="C:\Users\User\Documents\SpringDataRetakeDec2024\Skeleton\SolarMoons\src\test\resources" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\User\Documents\SpringDataRetakeDec2024\SolarMoons\src\main\resources\static\pics" />
+      <recent name="C:\Users\User\Documents\SpringDataRetakeDec2024\SolarMoons\src\main\resources\files\json" />
+      <recent name="C:\Users\User\Documents\SpringDataRetakeDec2024\SolarMoons\src\main\resources\static" />
+      <recent name="C:\Users\User\Documents\SpringDataRetakeDec2024\SolarMoons\src\main\resources" />
+      <recent name="C:\Users\User\Documents\SpringDataRetakeDec2024\SolarMoons\src\main\java\sofuni\exam\web\controllers" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="sofuni.exam.util" />
+      <recent name="sofuni.exam.database" />
+      <recent name="sofuni.exam.web.controllers" />
+      <recent name="sofuni.exam.models.entity" />
+      <recent name="sofuni.exam.web" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.SolarMoonsApplication">
+    <configuration name="sofuni.exam.export in SolarMoons" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SolarMoons" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="sofuni.exam.export.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="sofuni.exam.export" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="sofuni.exam.importDiscoverers in SolarMoons" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SolarMoons" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="sofuni.exam.importDiscoverers.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="sofuni.exam.importDiscoverers" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="sofuni.exam.importMoons in SolarMoons" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SolarMoons" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="sofuni.exam.importMoons.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="sofuni.exam.importMoons" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="sofuni.exam.importPlanets in SolarMoons" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SolarMoons" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="sofuni.exam.importPlanets.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="sofuni.exam.importPlanets" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="sofuni.exam.importPlanets.* and 2 more" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="SolarMoons" />
+      <option name="TEST_OBJECT" value="pattern" />
+      <patterns>
+        <pattern testClass="sofuni.exam.importPlanets.*" />
+        <pattern testClass="sofuni.exam.importMoons.*" />
+        <pattern testClass="sofuni.exam.importDiscoverers.*" />
+      </patterns>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SolarMoonsApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="SolarMoons" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="sofuni.exam.SolarMoonsApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.sofuni.exam.export in SolarMoons" />
+        <item itemvalue="JUnit.sofuni.exam.importPlanets.* and 2 more" />
+        <item itemvalue="JUnit.sofuni.exam.importMoons in SolarMoons" />
+        <item itemvalue="JUnit.sofuni.exam.importDiscoverers in SolarMoons" />
+        <item itemvalue="JUnit.sofuni.exam.importPlanets in SolarMoons" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fdfe4dae3a2d-intellij.indexing.shared.core-IU-243.22562.218" />
+        <option value="bundled-js-predefined-d6986cc7102b-deb605915726-JavaScript-IU-243.22562.218" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ee3767d5-8476-46a7-8b8d-db95cb2388c2" name="Changes" comment="" />
+      <created>1729406786369</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1729406786369</updated>
+      <workItem from="1729406787392" duration="247000" />
+      <workItem from="1729407066460" duration="38132000" />
+      <workItem from="1729754583241" duration="29013000" />
+      <workItem from="1730093133789" duration="1155000" />
+      <workItem from="1730094299689" duration="724000" />
+      <workItem from="1730095714096" duration="1717000" />
+      <workItem from="1730186425489" duration="5135000" />
+      <workItem from="1730292571767" duration="2311000" />
+      <workItem from="1730363826291" duration="1208000" />
+      <workItem from="1754469886645" duration="12002000" />
+      <workItem from="1754546542330" duration="6987000" />
+      <workItem from="1754833792423" duration="748000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/main/java/sofuni/exam/web/controllers/ImportController.java</url>
+          <line>58</line>
+          <properties class="sofuni.exam.web.controllers.ImportController" method="importPlanetsConfirm">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/main/java/sofuni/exam/service/Impl/MoonServiceImpl.java</url>
+          <line>97</line>
+          <properties class="sofuni.exam.service.Impl.MoonServiceImpl" method="create">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/sofuni/exam/service/Impl/DiscovererServiceImpl.java</url>
+          <line>46</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/sofuni/exam/service/Impl/MoonServiceImpl.java</url>
+          <line>59</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/sofuni/exam/service/Impl/MoonServiceImpl.java</url>
+          <line>79</line>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

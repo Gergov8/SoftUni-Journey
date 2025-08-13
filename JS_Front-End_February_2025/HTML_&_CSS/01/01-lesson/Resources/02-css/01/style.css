@@ -1,0 +1,31 @@
+h1 {
+    color: #7373f6;
+}
+
+p {
+    font-size: 21px;
+}
+
+.highlighted {
+    background: aquamarine;
+}
+
+#main-title {
+    color: #017501;
+}
+
+#special-paragraph {
+    font-style: italic;
+}
+
+ul {
+    list-style-type: armenian;
+}
+
+li {
+    color: burlywood;
+}
+
+div {
+    background: #642a9b;
+}

@@ -1,0 +1,52 @@
+.fa-brands {
+    font-size: 20px;
+}
+
+.social-media {
+    margin: 50px;
+}
+
+p {
+    font-size: 25px;
+    font-family: Lato, sans-serif;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.fa-brands {
+    border: 20px solid #ccc;
+    border-radius: 100%;
+    background-color: #ccc;
+    box-sizing: border-box;
+    margin-left: 10px;
+    transition: 0.4s;
+}
+
+.fa-facebook:hover {
+    color: #607aa3;
+    transition: 0.4s;
+}
+
+.fa-twitter:hover {
+    color: #1f97d4;
+    transition: 0.4s;
+}
+
+.fa-github:hover {
+    color: #829dc0;
+    transition: 0.4s;
+}
+
+.fa-discord:hover {
+    color: #8991ff;
+    transition: 0.4s;
+}
+
+.fa-brands:hover {
+   cursor: pointer;
+}
+
+.fa-brands:active {
+    color: rgba(0, 0, 0, 0.7);
+    transition: 0.4s;
+}

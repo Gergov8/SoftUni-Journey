@@ -1,0 +1,29 @@
+.flex-container-nowrap {
+    display: flex;
+    width: 400px;
+    padding: 1em;
+    border: 2px solid blue;
+    flex-wrap: nowrap;
+}
+
+.flex-item {
+    background: #eee;
+    padding: 20px;
+    border: 2px solid #000;
+}
+
+.flex-container-wrap {
+    display: flex;
+    width: 400px;
+    padding: 1em;
+    border: 2px solid blue;
+    flex-wrap: wrap;
+}
+
+.flex-container-wrap-reverse {
+    display: flex;
+    width: 400px;
+    padding: 1em;
+    border: 2px solid blue;
+    flex-wrap: wrap-reverse;
+}

@@ -1,0 +1,9 @@
+p.highlighted {
+    color: #3562ff;
+    font-size: 20px;
+}
+
+div#special {
+    background-color: #fdc007;
+    padding-left: 2px;
+}

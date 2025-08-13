@@ -1,0 +1,38 @@
+.flex-container {
+    display: flex;
+    width: 400px;
+    padding: 1em;
+    border: 2px solid blue;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.flex-item {
+    background: #eee;
+    padding: 20px;
+    border: 2px solid #000;
+}
+
+.nogrow {
+    flex-grow: 0;
+}
+
+.grow1 > .flex-item {
+    flex-grow: 1;
+}
+
+.grow-ch-2 .flex-item:nth-child(2) {
+    flex-grow: 1;
+}
+
+.grow-prop .flex-item:nth-child(1) {
+    flex-grow: 1;
+}
+
+.grow-prop .flex-item:nth-child(2) {
+    flex-grow: 2;
+}
+
+.grow-prop .flex-item:nth-child(3) {
+    flex-grow: 3;
+}

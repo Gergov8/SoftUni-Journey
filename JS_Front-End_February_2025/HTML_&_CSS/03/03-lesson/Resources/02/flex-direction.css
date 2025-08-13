@@ -1,0 +1,36 @@
+.flex-container-row {
+    display: flex;
+    width: 400px;
+    padding: 1em;
+    border: 2px solid blue;
+}
+
+.flex-item {
+    background: #eee;
+    padding: 20px;
+    border: 2px solid #000;
+}
+
+.flex-container-row-reverse {
+    display: flex;
+    width: 400px;
+    padding: 1em;
+    border: 2px solid blue;
+    flex-direction: row-reverse;
+}
+
+.flex-container-column {
+    display: flex;
+    width: 400px;
+    padding: 1em;
+    border: 2px solid blue;
+    flex-direction: column;
+}
+
+.flex-container-column-reverse {
+    display: flex;
+    width: 400px;
+    padding: 1em;
+    border: 2px solid blue;
+    flex-direction: column-reverse;
+}

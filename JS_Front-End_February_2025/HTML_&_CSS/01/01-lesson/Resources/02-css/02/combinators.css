@@ -1,0 +1,16 @@
+div p {
+    color: #3562ff;
+}
+
+ul > li {
+    list-style-type: lower-greek;
+}
+
+div + p {
+    color: blue;
+    background-color: rgba(128, 128, 128, 0.49);
+}
+
+p > span {
+    color: red;
+}
